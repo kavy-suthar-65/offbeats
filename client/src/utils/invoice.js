@@ -3,7 +3,7 @@ import { formatDate, getImageUrl } from './api';
 export function printOrderInvoice(
   ord,
   {
-    siteName = 'KavyStore',
+    siteName = 'Offbeats',
     siteSubtitle = 'Premium Clothing',
     storeAddress = 'Surat, India',
     gstNumber = '',
@@ -13,7 +13,7 @@ export function printOrderInvoice(
   if (!ord) return false;
   const printWindow = window.open('', '_blank');
   if (!printWindow) return false;
-  const brand = (siteName || 'KavyStore').trim();
+  const brand = (siteName || 'Offbeats').trim();
   const tagline = (siteSubtitle || 'Premium Clothing').trim();
 
   const items = Array.isArray(ord.items) ? ord.items : [];

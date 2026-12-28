@@ -17,7 +17,7 @@ export default function WhatsAppButton() {
 
   const number = getSetting('general', 'whatsapp_number', '');
   const cleanNumber = String(number || '').replace(/[^0-9]/g, '');
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
 
   useEffect(() => {
     if (!open) return undefined;

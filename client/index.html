@@ -2,76 +2,30 @@
 <html lang="en">
 
 <head>
-  <script>
-    (function () {
-      try {
-        var path = window.location.pathname || '/';
-        if (path.indexOf('/kavy-admin-x7') === 0) return;
-        var key = 'kavy_intro_played';
-        try {
-          window.localStorage.removeItem(key);
-        } catch (err) {}
-        var seen = null;
-        try {
-          seen = window.sessionStorage.getItem(key);
-        } catch (err) {}
-        if (!seen) {
-          window.__KAVY_INTRO_PENDING__ = true;
-          document.documentElement.classList.add('kavy-intro-lock', 'kavy-intro-boot');
-        }
-      } catch (e) {}
-    })();
-  </script>
   <style>
     html {
       background-color: #FAF5E8;
     }
-    html.kavy-intro-lock,
-    html.kavy-intro-lock body {
-      overflow: hidden !important;
-      height: 100% !important;
-    }
-    html.kavy-intro-boot body::after {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background: #F8F4E5;
-      z-index: 99998;
-      pointer-events: all;
-    }
   </style>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-56E2847ZGH"></script>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K9KHDTSM"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-56E2847ZGH');
-  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="google-site-verification" content="hY0uudXNYUPpmUqQe_lNE77EdXL5yULbYjGMyyP6BaY" />
-  <meta name="google-site-verification" content="0npuWfkXD0vj0gRsfCpQK6ZSHcjQcfMb9bQH1tBlee4" />
-  <meta name="application-name" content="KavyStore" />
-  <meta name="apple-mobile-web-app-title" content="KavyStore" />
+  <meta name="application-name" content="Offbeats" />
+  <meta name="apple-mobile-web-app-title" content="Offbeats" />
   <meta name="description"
-    content="KavyStore — Premium clothing for the modern individual. Shop the latest collections." />
-  <meta property="og:site_name" content="KavyStore" />
-  <meta property="og:title" content="KavyStore — Premium Clothing" />
+    content="Offbeats — Premium clothing for the modern individual. Shop the latest collections." />
+  <meta property="og:site_name" content="Offbeats" />
+  <meta property="og:title" content="Offbeats — Premium Clothing" />
   <meta property="og:description"
-    content="Shop the latest collections from KavyStore. Premium quality, modern design." />
+    content="Shop the latest collections from Offbeats. Premium quality, modern design." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://bykavy.bond/" />
-  <meta property="og:image" content="https://bykavy.bond/logo.jpg" />
+  <meta property="og:image" content="/logo.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="canonical" href="https://bykavy.bond/" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "KavyStore",
-      "alternateName": ["Kavy Store", "KavyStore"],
+      "name": "Offbeats",
+      "alternateName": ["Offbeats Store", "Offbeats"],
       "url": "https://kavystore.bond/"
     }
   </script>
@@ -79,7 +33,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "KavyStore",
+      "name": "Offbeats",
       "url": "https://kavystore.bond/",
       "logo": "https://kavystore.bond/logo.jpg"
     }
@@ -93,10 +47,10 @@
     <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   </noscript>
-  <link rel="icon" type="image/png" href="/favicon.png?v=3" />
-  <link rel="shortcut icon" type="image/png" href="/favicon.png?v=3" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
-  <title>KavyStore — ELEVATE YOUR EVERYDAY</title>
+  <link rel="icon" type="image/png" href="/favicon.png?v=4" />
+  <link rel="shortcut icon" type="image/png" href="/favicon.png?v=4" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4" />
+  <title>OFFBEATS — ELEVATE YOUR EVERYDAY</title>
 </head>
 
 <body>

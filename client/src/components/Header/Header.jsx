@@ -175,7 +175,7 @@ export default function Header() {
   const { wishlistCount } = useWishlist();
   const location = useLocation();
 
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
   const rawFreeThreshold = parseFloat(getSetting('shipping', 'free_shipping_threshold', '1999'));
   const freeShippingThreshold = (Number.isFinite(rawFreeThreshold) ? rawFreeThreshold : 1999).toLocaleString('en-IN');
   const annoEnabledRaw = getSetting('announcement', 'announcement_enabled', '1');

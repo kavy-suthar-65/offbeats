@@ -156,7 +156,7 @@ export function ThemeProvider({ children }) {
 
   const reloadSettings = useCallback(() => loadSettings({ broadcast: true }), [loadSettings]);
 
-  const siteName = getSetting('general', 'site_name', 'KavyStore') || 'KavyStore';
+  const siteName = getSetting('general', 'site_name', 'Offbeats') || 'Offbeats';
   const siteSubtitle = getSetting('general', 'site_subtitle', 'Premium Clothing');
   const currencySymbol = getSetting('general', 'currency_symbol', '₹') || '₹';
 

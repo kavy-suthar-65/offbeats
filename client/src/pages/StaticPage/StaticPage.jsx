@@ -95,7 +95,7 @@ export default function StaticPage({ forcedSlug }) {
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
   const rawWhatsapp = getSetting('general', 'whatsapp_number', '919876543210').replace(/[^0-9]/g, '');
   const whatsappUrl = `https://wa.me/${rawWhatsapp || '919876543210'}`;
   const supportEmail = getSetting('general', 'contact_email', '') || getSetting('general', 'support_email', 'kavy6565@gmail.com');
@@ -159,7 +159,7 @@ export default function StaticPage({ forcedSlug }) {
 
   const isContactPage = slug === 'contact' || slug === 'contact-us';
   const cleanTitle = page?.title
-    ? page.title.replace(/\s*[—-]\s*(?:ByKAVY\.(?:bond|in)|KavyStore)/i, '')
+    ? page.title.replace(/\s*[—-]\s*Offbeats/i, '')
     : '';
 
   const processContent = (html) => {

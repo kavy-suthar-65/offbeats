@@ -54,7 +54,7 @@ const DEFAULT_REVIEWS = [
     city: 'Pune',
     rating: 5,
     date: '1m ago',
-    comment: 'My fourth order from KavyStore. Consistent quality every single time with clean detailing.',
+    comment: 'My fourth order from Offbeats. Consistent quality every single time with clean detailing.',
     product: 'Matte Travel Flask',
   },
   {
@@ -110,7 +110,7 @@ export default function ReviewCarousel({ reviews = [], products = [] }) {
   const { user } = useAuth();
   const toast = useToast();
 
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
   const wrapperRef = useRef(null);
 
   const [customReviews, setCustomReviews] = useState([]);

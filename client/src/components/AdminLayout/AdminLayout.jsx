@@ -221,7 +221,7 @@ export default function AdminLayout() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
 
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
   const maintenanceRaw = getSetting('general', 'maintenance_mode', '0');
   const maintenanceActive = maintenanceRaw === '1' || maintenanceRaw === 'true' || maintenanceRaw === true;
 

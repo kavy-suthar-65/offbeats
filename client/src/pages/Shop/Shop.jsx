@@ -242,7 +242,7 @@ export default function Shop() {
       'Modern silhouettes crafted for everyday wear — explore elevated essentials, outerwear, and seasonal drops.';
 
   const { siteName } = useTheme();
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
 
   const kickerText = sale === 'true'
     ? 'SEASONAL MARKDOWNS'

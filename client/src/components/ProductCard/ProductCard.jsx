@@ -22,7 +22,7 @@ export default function ProductCard({ product, index = 0 }) {
   const wishlisted = isWishlisted(product?.slug);
   const isOutOfStock = product?.stock <= 0;
   const discountPercent = calcDiscount(product?.price, product?.compare_at_price);
-  const subtitleText = product?.brand_name || product?.brand || product?.category_name || 'KavyStore';
+  const subtitleText = product?.brand_name || product?.brand || product?.category_name || 'Offbeats';
 
   const handleQuickAdd = async (e) => {
     e.preventDefault();

@@ -202,7 +202,7 @@ export default function FeatureCustomerShowcase() {
           <div className="fcs-header__copy">
             <h2 className="fcs-title">Feature &amp; Customer Showcase</h2>
             <p className="fcs-subtitle">
-              Real stories, everyday tailoring, and breathable organic weaves styled by the KavyStore community.
+              Real stories, everyday tailoring, and breathable organic weaves styled by the Offbeats community.
             </p>
           </div>
 
@@ -227,7 +227,7 @@ export default function FeatureCustomerShowcase() {
 
             <Link
               to={exploreTo}
-              onClick={() => openToast('Opening KavyStore Community Lookbook...')}
+              onClick={() => openToast('Opening Offbeats Community Lookbook...')}
               className="fcs-explore-btn"
             >
               <span>Explore All Looks</span>
@@ -714,7 +714,7 @@ export default function FeatureCustomerShowcase() {
         <div className={`fcs-toast ${toastState.visible ? 'fcs-toast--visible' : ''}`} role="status" aria-live="polite">
           <div className="fcs-toast__inner">
             <span className="fcs-toast__dot" aria-hidden="true" />
-            <span>{toastState.message || 'Added to your KavyStore bag'}</span>
+            <span>{toastState.message || 'Added to your Offbeats bag'}</span>
           </div>
         </div>,
         document.body

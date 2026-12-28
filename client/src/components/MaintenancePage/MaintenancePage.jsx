@@ -6,7 +6,7 @@ import './MaintenancePage.css';
 export default function MaintenancePage({ previewMode = false, onClosePreview }) {
   const { siteName, siteSubtitle, getSetting } = useTheme();
 
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
   const brandTagline = (siteSubtitle || 'Premium Clothing').trim();
   const title = getSetting('general', 'maintenance_title', "We'll Be Right Back") || "We'll Be Right Back";
   const message =

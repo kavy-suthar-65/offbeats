@@ -290,7 +290,7 @@ export default function CustomerDashboard() {
               <span className="mobile-account-avatar__dot" />
             </div>
             <div className="mobile-account-hero__text">
-              <span className="mobile-account-badge">KavyStore Member</span>
+              <span className="mobile-account-badge">Offbeats Member</span>
               <h1 className="mobile-account-name">{displayName}</h1>
               <p className="mobile-account-email">{user?.email}</p>
             </div>

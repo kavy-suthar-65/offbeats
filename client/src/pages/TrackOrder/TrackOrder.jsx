@@ -10,7 +10,7 @@ export default function TrackOrder() {
   const [error, setError] = useState('');
   const [order, setOrder] = useState(null);
 
-  usePageMeta({ title: 'Track Your Order — KavyStore', description: 'Track live shipping status and AWB updates for your KavyStore order.' });
+  usePageMeta({ title: 'Track Your Order — Offbeats', description: 'Track live shipping status and AWB updates for your Offbeats order.' });
 
   const handleTrack = async (e) => {
     e.preventDefault();

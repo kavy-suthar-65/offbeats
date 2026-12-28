@@ -10,7 +10,7 @@ export default function MobileNav({ isOpen, onClose, navLinks }) {
   const drawerRef = useRef(null);
   const { user, isAuthenticated } = useAuth();
   const { siteName } = useTheme();
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
 
   const accountLink = isAuthenticated
     ? (user?.role === 'admin' ? '/kavy-admin-x7' : '/account')

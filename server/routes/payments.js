@@ -67,7 +67,7 @@ router.post('/process', async (req, res) => {
 
         const upiId = String(cfg.cod_upi_id || '').trim();
         const qrUrl = String(cfg.cod_upi_qr_url || '').trim();
-        const upiName = String(cfg.cod_upi_name || 'KavyStore').trim();
+        const upiName = String(cfg.cod_upi_name || 'Offbeats').trim();
 
         if (!upiId && !qrUrl) {
           return res.status(400).json({

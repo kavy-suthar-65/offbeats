@@ -1,8 +1,6 @@
 import { useEffect } from 'react';
 import { useTheme } from '../context/ThemeContext';
 
-const SITE_URL = 'https://bykavy.bond';
-
 function setMetaTag(attrName, attrVal, content) {
   if (!content) return;
   let el = document.querySelector(`meta[${attrName}="${attrVal}"]`);
@@ -16,10 +14,10 @@ function setMetaTag(attrName, attrVal, content) {
 
 export function usePageMeta({ title, description, jsonLd }) {
   const { siteName } = useTheme();
-  const brand = (siteName || 'KavyStore').trim();
+  const brand = (siteName || 'Offbeats').trim();
 
   useEffect(() => {
-    const cleanTitle = title ? title.replace(/\s*—\s*KavyStore$/i, '') : '';
+    const cleanTitle = title ? title.replace(/\s*—\s*Offbeats$/i, '') : '';
     const resolvedTitle = cleanTitle
       ? (cleanTitle.includes(brand) ? cleanTitle : `${cleanTitle} — ${brand}`)
       : brand;
@@ -34,7 +32,7 @@ export function usePageMeta({ title, description, jsonLd }) {
       setMetaTag('property', 'og:description', description);
     }
 
-    const pageUrl = `${SITE_URL}${window.location.pathname || '/'}`;
+    const pageUrl = `${window.location.origin}${window.location.pathname || '/'}`;
     setMetaTag('property', 'og:url', pageUrl);
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {

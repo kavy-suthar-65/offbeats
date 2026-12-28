@@ -357,7 +357,7 @@ export default function Checkout() {
           key: payInit.key_id,
           amount: payInit.amount,
           currency: payInit.currency || 'INR',
-          name: (siteName || 'KavyStore').trim(),
+          name: (siteName || 'Offbeats').trim(),
           description: `Order #${orderNumber}`,
           order_id: payInit.order_id,
           timeout: 600,

@@ -9,7 +9,7 @@ export default function Cart() {
   const { getSetting } = useTheme();
   const navigate = useNavigate();
 
-  usePageMeta({ title: 'Shopping Cart — KavyStore' });
+  usePageMeta({ title: 'Shopping Cart — Offbeats' });
 
   const rawThreshold = parseFloat(getSetting('shipping', 'free_shipping_threshold', '1999'));
   const rawDefaultShipping = parseFloat(getSetting('shipping', 'default_shipping_cost', '99'));

@@ -12,16 +12,16 @@ export default function Footer() {
   const [email, setEmail] = useState('');
   const [newsletterStatus, setNewsletterStatus] = useState('idle');
 
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
   const brandTagline = (siteSubtitle || 'Premium Clothing').trim();
   const contactPhone = getSetting('general', 'contact_phone', '+229 0129892228');
   const contactEmail = getSetting('general', 'contact_email', 'kavy6565@gmail.com');
   const storeAddress = getSetting('general', 'address', 'Surat, Gujarat — 395006');
-  const instaUrl = getSetting('social', 'instagram_url', 'https://instagram.com/bykavy');
-  const fbUrl = getSetting('social', 'facebook_url', 'https://facebook.com/bykavy');
+  const instaUrl = getSetting('social', 'instagram_url', '');
+  const fbUrl = getSetting('social', 'facebook_url', '');
   const twitterUrl = getSetting('social', 'twitter_url', '');
-  const ytUrl = getSetting('social', 'youtube_url', 'https://youtube.com/@bykavy');
-  const pinUrl = getSetting('social', 'pinterest_url', 'https://pinterest.com/bykavy');
+  const ytUrl = getSetting('social', 'youtube_url', '');
+  const pinUrl = getSetting('social', 'pinterest_url', '');
 
   const iconMaskStyle = {
     WebkitMaskImage: `url(${logoIcon})`,

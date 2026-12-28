@@ -37,7 +37,7 @@ export default function AdminPayments() {
   const [codAdvanceEnabled, setCodAdvanceEnabled] = useState(true);
   const [codAdvanceAmount, setCodAdvanceAmount] = useState('199');
   const [codUpiId, setCodUpiId] = useState('');
-  const [codUpiName, setCodUpiName] = useState('KavyStore');
+  const [codUpiName, setCodUpiName] = useState('Offbeats');
   const [codUpiQrUrl, setCodUpiQrUrl] = useState('');
   const [generatedQrPreview, setGeneratedQrPreview] = useState('');
   const [uploadingQr, setUploadingQr] = useState(false);
@@ -70,7 +70,7 @@ export default function AdminPayments() {
     setCodAdvanceEnabled(getSetting('payment', 'cod_advance_enabled', '1') !== '0');
     setCodAdvanceAmount(getSetting('payment', 'cod_advance_amount', '199') || '199');
     setCodUpiId(getSetting('payment', 'cod_upi_id', ''));
-    setCodUpiName(getSetting('payment', 'cod_upi_name', 'KavyStore') || 'KavyStore');
+    setCodUpiName(getSetting('payment', 'cod_upi_name', 'Offbeats') || 'Offbeats');
     setCodUpiQrUrl(getSetting('payment', 'cod_upi_qr_url', ''));
   }, [getSetting]);
 
@@ -83,7 +83,7 @@ export default function AdminPayments() {
     const amt = Math.max(1, Number(codAdvanceAmount) || 199).toFixed(2);
     const params = new URLSearchParams({
       pa: cleanUpi,
-      pn: codUpiName.trim() || 'KavyStore',
+      pn: codUpiName.trim() || 'Offbeats',
       am: amt,
       cu: 'INR',
       tn: 'COD Advance Payment',
@@ -182,7 +182,7 @@ export default function AdminPayments() {
         { key: 'cod_advance_enabled', value: codAdvanceEnabled ? '1' : '0', group_name: 'payment' },
         { key: 'cod_advance_amount', value: String(codAdvanceAmount || '199').trim(), group_name: 'payment' },
         { key: 'cod_upi_id', value: codUpiId.trim(), group_name: 'payment' },
-        { key: 'cod_upi_name', value: codUpiName.trim() || 'KavyStore', group_name: 'payment' },
+        { key: 'cod_upi_name', value: codUpiName.trim() || 'Offbeats', group_name: 'payment' },
         { key: 'cod_upi_qr_url', value: codUpiQrUrl.trim(), group_name: 'payment' },
       ];
 
@@ -533,7 +533,7 @@ export default function AdminPayments() {
                         <input
                           type="text"
                           className="input"
-                          placeholder="KavyStore"
+                          placeholder="Offbeats"
                           value={codUpiName}
                           onChange={(e) => setCodUpiName(e.target.value)}
                         />

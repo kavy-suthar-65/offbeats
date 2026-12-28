@@ -252,7 +252,7 @@ function SaleBannerSlider() {
 
 export default function Home() {
   const { siteName, siteSubtitle } = useTheme();
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
   const brandTagline = (siteSubtitle || 'Premium Clothing').trim();
 
   usePageMeta({

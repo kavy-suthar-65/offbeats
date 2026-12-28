@@ -78,7 +78,7 @@ export default function AdminSettings() {
 
   // Keep form inputs synced whenever settings load or refresh from server
   useEffect(() => {
-    setName(getSetting('general', 'site_name', 'KavyStore') || 'KavyStore');
+    setName(getSetting('general', 'site_name', 'Offbeats') || 'Offbeats');
     setSubtitle(getSetting('general', 'site_subtitle', 'Premium Clothing'));
     setEmail(getSetting('general', 'contact_email', ''));
     setPhone(getSetting('general', 'contact_phone', ''));
@@ -116,7 +116,7 @@ export default function AdminSettings() {
     try {
       await api.post('/admin/settings', {
         settings: [
-          { key: 'site_name', value: name.trim() || 'KavyStore', group_name: 'general' },
+          { key: 'site_name', value: name.trim() || 'Offbeats', group_name: 'general' },
           { key: 'site_subtitle', value: subtitle.trim(), group_name: 'general' },
           { key: 'contact_email', value: email.trim(), group_name: 'general' },
           { key: 'contact_phone', value: phone.trim(), group_name: 'general' },

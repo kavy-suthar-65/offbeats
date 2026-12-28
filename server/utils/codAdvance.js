@@ -119,7 +119,7 @@ export function buildUpiPaymentUri({ upiId, upiName, amount, orderNumber }) {
 
   const params = new URLSearchParams({
     pa: cleanUpi,
-    pn: String(upiName || 'KavyStore').trim() || 'KavyStore',
+    pn: String(upiName || 'Offbeats').trim() || 'Offbeats',
     am: Number(amount || 0).toFixed(2),
     cu: 'INR',
     tn: `COD Advance ${orderNumber}`,

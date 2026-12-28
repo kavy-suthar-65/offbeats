@@ -9,7 +9,6 @@ import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
 import CartDrawer from './components/CartDrawer/CartDrawer';
 import WhatsAppButton from './components/WhatsAppButton/WhatsAppButton';
-import IntroOverlay from './components/IntroOverlay/IntroOverlay';
 import MaintenancePage from './components/MaintenancePage/MaintenancePage';
 import routes from './router';
 
@@ -107,7 +106,6 @@ export default function App() {
         <WishlistProvider>
           <CartProvider>
             <ToastProvider>
-              <IntroOverlay />
               <AppShell />
             </ToastProvider>
           </CartProvider>

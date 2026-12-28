@@ -132,7 +132,7 @@ export default function Login() {
         {/* Brand Header */}
         <div className="auth-brand-badge">
           <span className="auth-badge-dot"></span>
-          <span>KavyStore Official Security</span>
+          <span>Offbeats Official Security</span>
         </div>
 
         <div className="auth-card-modern">
@@ -427,7 +427,7 @@ export default function Login() {
           {/* Bottom Switcher */}
           <div className="auth-card-footer">
             <p>
-              New to KavyStore?{' '}
+              New to Offbeats?{' '}
               <Link to={`/register?redirect=${encodeURIComponent(redirectUrl)}`} className="auth-highlight-link">
                 Create an Account
               </Link>

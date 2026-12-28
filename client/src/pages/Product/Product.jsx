@@ -120,7 +120,7 @@ export default function Product() {
   const { addItem } = useCart();
   const { user } = useAuth();
   const { siteName } = useTheme();
-  const brandName = (siteName || 'KavyStore').trim();
+  const brandName = (siteName || 'Offbeats').trim();
   const { isWishlisted: checkWishlisted, toggleWishlist } = useWishlist();
   const toast = useToast();
 
@@ -221,7 +221,7 @@ export default function Product() {
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: p.title,
-      url: `https://bykavy.bond/product/${p.slug}`,
+      url: `${window.location.origin}/product/${p.slug}`,
       brand: {
         '@type': 'Brand',
         name: brandName,
