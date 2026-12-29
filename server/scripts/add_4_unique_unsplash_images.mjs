@@ -109,7 +109,7 @@ async function fetchUnsplashQuery(query, page = 1) {
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       const res = await fetch(url, {
-        headers: { 'User-Agent': 'KavyStore/1.0 (https://bykavy.bond)' },
+        headers: { 'User-Agent': 'Offbeats/1.0 (https://offbeats.bond)' },
         signal: AbortSignal.timeout(8000),
       });
       if (!res.ok) {
